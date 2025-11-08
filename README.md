@@ -1,4 +1,3 @@
-```markdown
 # TFPBD YOLO – Traffic Detection in Dhaka
 
 This project uses a YOLOv8 **object detector** on Dhaka road scenes to detect 8 road-user classes:
